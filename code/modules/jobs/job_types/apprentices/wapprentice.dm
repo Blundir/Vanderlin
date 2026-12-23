@@ -50,6 +50,7 @@
 	can_be_apprentice = TRUE
 
 	allowed_races = RACES_PLAYER_ALL
+	blacklisted_species = list(SPEC_ID_HALF_SNOW_ELF, SPEC_ID_SNOW_ELF)
 	allowed_ages = list(AGE_CHILD, AGE_ADULT)
 	allowed_sexes = list(MALE, FEMALE)
 	allowed_patrons = list(/datum/patron/divine/noc, /datum/patron/inhumen/zizo)

@@ -163,7 +163,7 @@
 	cmode_music = 'sound/music/cmode/towner/CombatInn.ogg'
 
 	allowed_races = RACES_PLAYER_ALL
-
+	blacklisted_species = list(SPEC_ID_HALF_SNOW_ELF, SPEC_ID_SNOW_ELF)
 	outfit = /datum/outfit/tapster
 
 	attribute_sheet = /datum/attribute_holder/sheet/job/tapster
